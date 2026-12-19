@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resource/style.qss</file>
+        <file>resource/icon/monitor.svg</file>
+        <file>resource/icon/monitor_on.svg</file>
+        <file>resource/icon/param.svg</file>
+        <file>resource/icon/param_on.svg</file>
+        <file>resource/icon/alarm.svg</file>
+        <file>resource/icon/alarm_on.svg</file>
+        <file>resource/icon/query.svg</file>
+        <file>resource/icon/query_on.svg</file>
+        <file>resource/icon/setting.svg</file>
+        <file>resource/icon/setting_on.svg</file>
+        <file>resource/icon/arrow_up.svg</file>
+        <file>resource/icon/arrow_down.svg</file>
+        <file>sql/schema.sql</file>
+</qresource>
+</RCC>
