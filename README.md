@@ -40,5 +40,3 @@ UpMonitor/
 1. 使用 Qt Creator 打开 `UpMonitor.pro`，选择可用的 Qt 5 64 位构建套件，构建并运行。
 2. 按现场修改 `config/config.ini`：默认 PLC 为 `192.168.1.25:502`，从站号 `1`，采集周期 `200 ms`；界面刷新间隔和缓存上限也在此配置。
 3. 运行时配置位于可执行文件目录的 `config/config.ini`，历史数据保存在同目录下的 `db/upmonitor.db`（SQLite）。
-
-> 需要已安装 Qt 5 及对应编译器。当前虚拟机直接执行 `qmake` 可能提示未找到 Qt 安装，请先在 Qt Creator 中配置好 Qt 5 套件。
